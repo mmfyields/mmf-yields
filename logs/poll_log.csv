@@ -355,3 +355,6 @@ polled_at_et,fund,as_of,status,trigger
 2026-12-23T05:50:43-05:00,VUSXX,2026-12-22,new,schedule
 2026-12-23T05:50:47-05:00,VMSXX,2026-12-22,new,schedule
 2026-12-23T22:09:14-05:00,TTTXX,2026-12-23,new,schedule
+2026-12-24T05:52:13-05:00,VMFXX,2026-12-23,new,schedule
+2026-12-24T05:52:16-05:00,VUSXX,2026-12-23,new,schedule
+2026-12-24T05:52:20-05:00,VMSXX,2026-12-23,new,schedule
